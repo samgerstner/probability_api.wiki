@@ -1,0 +1,1 @@
+Welcome to the GitHub documentation for the probability API. This wiki contains detailed documentation about installation, using the API, and more. If you have a problem or discover a bug, please [open an issue](https://github.com/samgerstner/probability_api/issues) on GitHub. 
