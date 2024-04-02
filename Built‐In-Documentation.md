@@ -1,0 +1,5 @@
+This project implements OpenAPI 3.0 compliant API documentation that is available in visual, JSON, & YAML formats via application URLs. For more information on the OpenAPI 3.0 specification, please [visit their website](https://spec.openapis.org/oas/v3.0.0). The visual documentation is implemented via [Swagger UI](https://swagger.io/tools/swagger-ui/) and allows you to make requests directly from the page. The JSON and YAML documentation can be imported into popular HTTP clients such as [Postman](https://www.postman.com/) to avoid manual creation of your HTTP requests. The documentation is available by appending the following URIs to your application's base URL.
+
+- **Visual/Swagger UI**: /docs/visual (i.e. https://myapp.example.com/docs/visual)
+- **JSON**: /docs (i.e. https://myapp.example.com/docs)
+- **YAML**: /docs.yaml (i.e. https://myapp.example.com/docs.yaml)
